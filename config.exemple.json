@@ -1,0 +1,18 @@
+{
+ "titre": "Centimes",
+ "capital_fictif": 200,
+ "mise_fictive": 2,
+ "cryptos": ["btc", "eth", "sol", "xrp"],
+ "durees_minutes": [5, 15],
+ "pause_secondes": 12,
+ "regles": {
+  "presque_sur_min": 0.98,
+  "presque_sur_max": 0.999,
+  "presque_sur_reste_max_s": 120,
+  "explosif_min": 0.01,
+  "explosif_max": 0.15,
+  "explosif_reste_min_s": 30,
+  "arbitrage_min": 0.002,
+  "glissement_etude": 0.01
+ }
+}

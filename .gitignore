@@ -1,0 +1,5 @@
+config.json
+journal/*
+!journal/README.md
+__pycache__/
+terminal.html

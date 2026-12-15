@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python outils/centimes.py:*)",
+      "Bash(python3 outils/centimes.py:*)",
+      "Bash(py outils/centimes.py:*)",
+      "Bash(python --version)",
+      "Bash(python3 --version)",
+      "Bash(py --version)",
+      "WebSearch",
+      "WebFetch",
+      "Edit(journal/**)",
+      "Edit(config.json)"
+    ]
+  }
+}
